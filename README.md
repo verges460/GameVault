@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# GameVault
+Aplicación web desarrollada en React para gestionar videojuegos mediante operaciones CRUD, utilizando Local Storage, consumo de API y buenas prácticas de desarrollo.
+>>>>>>> e3f86ed90c30ebb70b55f8bed057a920b87cc7f6
